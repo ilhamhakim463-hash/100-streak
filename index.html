@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 Days With You 🔥</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">🔥 100 Days</div>
+  <div class="nav-counter" id="nav-day">Day 100</div>
+  <button class="music-btn" onclick="toggleMusic()" id="musicBtn">♫ Music</button>
+</nav>
+
+<!-- ═══════════════════════════════════
+     SECTION 1 — HERO
+════════════════════════════════════ -->
+<section id="hero">
+  <div class="fire-bg" id="fireBg"></div>
+  <div class="hero-content">
+
+    <!-- 🔧 GANTI: badge label -->
+    <div class="fire-badge">🔥 Day 100 · Special Edition</div>
+
+    <!-- 🔧 GANTI: judul utama -->
+    <h1 class="hero-title">
+      <span>100 Days</span>
+      <span>With You</span>
+    </h1>
+
+    <!-- 🔧 GANTI: subtext hero -->
+    <p class="hero-sub">"dan aku masih pengen nambah ribuan hari lagi."</p>
+
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="smoothScroll('timeline')">✦ Mulai Lihat</button>
+      <button class="btn-secondary" onclick="smoothScroll('counter')">Lihat Timer</button>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 2 — TIMELINE KENANGAN
+     Cara tambah kartu:
+     Copy satu blok .tl-item lalu paste di bawahnya.
+     Kartu ganjil (1,3,5) = kiri | genap (2,4,6) = kanan
+════════════════════════════════════ -->
+<section id="timeline">
+  <div class="section-header">
+    <div class="section-tag">✦ kenangan kita ✦</div>
+    <h2 class="section-title">Timeline Cinta</h2>
+  </div>
+  <div class="timeline-wrap">
+    <div class="timeline-line"></div>
+
+    <!-- KARTU 1 -->
+    <div class="tl-item">
+      <div class="tl-card">
+        <!-- 🔧 Ganti emoji ATAU pakai <img src="assets/images/vi.png"> -->
+        <img class="tl-img" src="assets/vi.png" alt="Foto Kenangan">
+        <!-- 🔧 GANTI tanggal, judul, caption -->
+        <div class="tl-date">Hari Pertama — 12 Februari 2026</div>
+        <div class="tl-title">Hari Kita Kenal</div>
+        <div class="tl-caption">Mulai dari sini, semuanya terasa berbeda. Dunia berputar sedikit lebih cepat.</div>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-gap"></div>
+    </div>
+
+    <!-- KARTU 2 -->
+    <div class="tl-item">
+      <div class="tl-gap"></div>
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <img class="tl-img" src="assets/vv.jpeg" alt="Foto Kenangan">
+        <div class="tl-date">Seminggu Kemudian</div>
+        <div class="tl-title">First Call</div>
+        <div class="tl-caption">Telepon pertama yang berasa terlalu cepat berakhir. Padahal udah 3 jam.</div>
+      </div>
+    </div>
+
+    <!-- KARTU 3 -->
+    <div class="tl-item">
+      <div class="tl-card">
+         <img class="tl-img" src="assets/viii.jpeg" alt="Foto Kenangan">
+        <div class="tl-date">Sebulan Kemudian</div>
+        <div class="tl-title">First Pap </div>
+        <div class="tl-caption">Foto pertama ka yang Kamu bilang jelek, tapi aku suka banget.</div>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-gap"></div>
+    </div>
+
+    <!-- KARTU 4 -->
+    <div class="tl-item">
+      <div class="tl-gap"></div>
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+         <img class="tl-img" src="assets/vvv.jpeg" alt="Foto Kenangan">
+        <div class="tl-date">Di Tengah Perjalanan</div>
+        <div class="tl-title">First Berantem Lucu</div>
+        <div class="tl-caption">Berantem soal hal kecil yang sekarang kita ketawain bareng.</div>
+      </div>
+    </div>
+
+    <!-- KARTU 5 -->
+    <div class="tl-item">
+      <div class="tl-card">
+         <img class="tl-img" src="assets/v.jpeg" alt="Foto Kenangan">
+        <div class="tl-date">Hari Ini</div>
+        <div class="tl-title">100 Hari Bersama</div>
+        <div class="tl-caption">Dan setiap harinya masih tetap bikin senyum sendiri. Terima kasih udah ada.</div>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-gap"></div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 3 — THINGS I LIKE
+     Cara tambah kartu: copy satu .flip-card lalu paste
+════════════════════════════════════ -->
+<section id="things">
+  <div class="section-header">
+    <div class="section-tag">✦ hal kecil yang kucinta ✦</div>
+    <h2 class="section-title">Things I Like About You</h2>
+  </div>
+  <div class="cards-grid">
+
+    <!-- 🔧 GANTI icon, judul depan, teks belakang kartu -->
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">😤</div><div class="card-title">Cara kamu marah</div></div>
+        <div class="flip-back"><div class="card-back-text">"Ngambek tapi tetep mau ditemenin. Lucunya ga ada obat sih."</div></div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">🥺</div><div class="card-title">Cara kamu ngambek</div></div>
+        <div class="flip-back"><div class="card-back-text">"Diem tapi matanya masih ngomong banyak hal. Aku hafal semua artinya."</div></div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">💬</div><div class="card-title">Cara kamu manggil aku</div></div>
+        <div class="flip-back"><div class="card-back-text">"Satu kata itu selalu berhasil bikin hatiku hangat. Tiap. Saat."</div></div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">😂</div><div class="card-title">Ketawa kamu</div></div>
+        <div class="flip-back"><div class="card-back-text">"Ketawa kamu tulus banget. Ga bisa ga ikutan ketawa kalau lihat kamu tawa."</div></div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">🌙</div><div class="card-title">Chat malam-malam</div></div>
+        <div class="flip-back"><div class="card-back-text">"Ketika udah ngantuk tapi tetap mau balas. Itu salah satu favorit aku."</div></div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="spawnHearts(event)">
+      <div class="flip-inner">
+        <div class="flip-front"><div class="card-icon">🫂</div><div class="card-title">Cara kamu perhatian</div></div>
+        <div class="flip-back"><div class="card-back-text">"Hal-hal kecil yang kamu lakuin tanpa sadar. Aku selalu notice, dan selalu suka."</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 4 — COUNTER REAL-TIME
+════════════════════════════════════ -->
+<section id="counter">
+  <div class="fire-bg" id="counterFire"></div>
+  <div class="section-header" style="position:relative;z-index:2">
+    <div class="section-tag">✦ real time ✦</div>
+    <h2 class="section-title">Sudah Berapa Lama</h2>
+  </div>
+  <div class="counter-grid" style="position:relative;z-index:2">
+    <div class="counter-box"><div class="counter-num" id="cnt-days">100</div><div class="counter-label">Hari</div></div>
+    <div class="counter-box"><div class="counter-num" id="cnt-hours">00</div><div class="counter-label">Jam</div></div>
+    <div class="counter-box"><div class="counter-num" id="cnt-mins">00</div><div class="counter-label">Menit</div></div>
+    <div class="counter-box"><div class="counter-num" id="cnt-secs">00</div><div class="counter-label">Detik</div></div>
+  </div>
+  <!-- 🔧 GANTI teks bawah counter -->
+  <p class="counter-note">sejak hari pertama kita bersama 🔥</p>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 5 — VOICE NOTE
+════════════════════════════════════ -->
+<section id="voice">
+  <div class="section-header">
+    <div class="section-tag">✦ pesan untukmu ✦</div>
+    <h2 class="section-title">Voice Note</h2>
+  </div>
+  <div class="voice-card">
+    <!-- 🔧 GANTI judul dan sub -->
+    <div class="voice-title">Sebuah Pesan</div>
+    <div class="voice-sub">dari aku, untuk kamu</div>
+    <div class="waveform" id="waveform">
+      <div class="wave-bar" style="height:20px;animation-delay:0s"></div>
+      <div class="wave-bar" style="height:40px;animation-delay:.1s"></div>
+      <div class="wave-bar" style="height:30px;animation-delay:.2s"></div>
+      <div class="wave-bar" style="height:50px;animation-delay:.3s"></div>
+      <div class="wave-bar" style="height:35px;animation-delay:.4s"></div>
+      <div class="wave-bar" style="height:45px;animation-delay:.5s"></div>
+      <div class="wave-bar" style="height:25px;animation-delay:.6s"></div>
+      <div class="wave-bar" style="height:55px;animation-delay:.7s"></div>
+      <div class="wave-bar" style="height:30px;animation-delay:.8s"></div>
+      <div class="wave-bar" style="height:40px;animation-delay:.9s"></div>
+      <div class="wave-bar" style="height:20px;animation-delay:1s"></div>
+      <div class="wave-bar" style="height:45px;animation-delay:1.1s"></div>
+    </div>
+    <button class="play-btn" onclick="playVoiceNote(this)">▶</button>
+
+    <!-- 🔧 GANTI teks voice note di sini -->
+    <div class="voice-text" id="voiceText">
+      "makasih ya udah bertahan sejauh ini...<br><br>
+      100 hari bukan waktu yang sebentar, tapi rasanya kayak sekedip aja. 
+      Kamu udah jadi bagian dari hari-hari aku dengan cara yang ga pernah aku duga.<br><br>
+      Terima kasih buat semua tawa, semua candaan konyol, dan semua momen kecil 
+      yang bikin aku sadar — ini beneran, dan aku bahagia."
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 6 — SURAT DIGITAL
+════════════════════════════════════ -->
+<section id="letter">
+  <div class="section-header">
+    <div class="section-tag">✦ surat untukmu ✦</div>
+    <h2 class="section-title">Surat Digital</h2>
+  </div>
+
+  <!-- Amplop (klik untuk buka) -->
+  <div class="envelope-wrap" id="envelopeWrap" onclick="openLetter()">
+    <span class="env-icon" id="envIcon">📩</span>
+    <div class="env-label">Open When Ready</div>
+    <div class="env-hint">klik untuk membuka surat</div>
+  </div>
+
+  <!-- Isi surat (tersembunyi dulu) -->
+  <div class="letter-content" id="letterContent">
+    <div class="letter-text" id="letterText">
+      <!-- 🔧 GANTI isi surat — setiap <p> muncul satu per satu -->
+      <p>Buat kamu,</p>
+      <p>Aku ga tau harus mulai dari mana. Tapi kalau kamu lagi baca ini, itu artinya kita udah melewati 100 hari bersama — dan itu bukan hal yang kecil.</p>
+      <p>Ada hari-hari yang berat, ada yang super menyenangkan, ada yang biasa aja tapi tetap berkesan karena kamu ada di dalamnya.</p>
+      <p>Kamu tau ga? Hal yang aku paling suka dari semua ini bukan momen besarnya — tapi hal-hal kecil yang kita lakuin tanpa sadar. Chat random tengah malam. Ketawa soal hal bodoh. Diam yang ga pernah terasa awkward.</p>
+      <p>100 hari ini bukan yang tercepat, tapi salah satu yang paling berarti.</p>
+      <p>Makasih udah jadi rumah paling nyaman sejauh ini.</p>
+    </div>
+    <!-- 🔧 GANTI tanda tangan -->
+    <div class="letter-sig" id="letterSig">— selalu, aku 🔥</div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════
+     SECTION 7 — SECRET ENDING
+════════════════════════════════════ -->
+<section id="ending">
+  <div class="section-header">
+    <div class="section-tag">✦ satu pertanyaan ✦</div>
+  </div>
+  <!-- 🔧 GANTI teks ending -->
+  <div class="ending-text">Ready for Day 101?</div>
+  <button class="ending-btn" onclick="triggerFinale()">Yes. ✨</button>
+</section>
+
+<!-- FIREWORKS & FINALE OVERLAY -->
+<div class="fireworks-wrap" id="fwWrap"></div>
+<div class="finale-msg" id="finaleMsg">
+  <!-- 🔧 GANTI pesan finale -->
+  <div class="finale-inner">aku masih milih kamu.<br>selamanya. 🔥</div>
+</div>
+
+<!-- ═══════════════════════════════════
+     AUDIO
+     🔧 Taruh file lagu kamu di assets/audio/
+     lalu ganti nama file di bawah
+════════════════════════════════════ -->
+<audio id="bgMusic" loop>
+  <source src="assets/audio/music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/main.js"></script>
+</body>
+</html>
